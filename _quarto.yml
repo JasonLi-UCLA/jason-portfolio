@@ -1,0 +1,16 @@
+project:
+  type: website
+website:
+  title: "Jason Li"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+
+
+

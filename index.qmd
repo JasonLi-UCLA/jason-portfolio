@@ -1,0 +1,79 @@
+---
+title: "Jason Li"
+about:
+  template: trestles
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/jasonli2718
+    - icon: github
+      text: GitHub
+      href: https://github.com/JasonLi-UCLA
+    - icon: envelope
+      text: Email
+      href: mailto:e4356e54@g.ucla.edu
+---
+
+Hi, I'm Jason! I'm a Statistics and Data Science student at UCLA. I enjoy turning messy real-world data into clear, practical answers, whether that's building dashboards, analyzing lab data, or predicting outcomes with machine learning.
+
+My favorite thing to do with data is apply it to sports: digging into player stats, building prediction models, and finding the patterns that box scores don't show at first glance.
+
+Lately I've gotten curious about the hardware and signals behind the data, which is pulling me toward electrical engineering as my next step.
+
+**Download my [CV](Jason_Li_Resume_2.pdf).**
+
+## Education
+
+University of California, Los Angeles | Los Angeles, CA\
+B.S. in Statistics and Data Science | Expected June 2027
+
+## Experience
+
+**Research Assistant**, Tripati Lab (UCLA) | Nov 2025 - Present
+
+- Process mass spectrometry datasets and integrate results into Easotope for isotope analysis
+- Build Excel visualizations to spot trends, outliers, and experimental consistency
+- Organize experimental datasets to support ongoing lab research
+
+**Data Analyst / Business Analyst Intern**, Shopee (Remote) | Jun 2025 - Sept 2025
+
+- Built a SQL + Python word cloud tool that scanned 5,000+ user reviews daily to surface the most common words and phrases
+- Created self-refreshing Google/Excel Sheets that flagged daily SKU listing errors
+- Designed Tableau dashboards to track KPIs and cross-regional sales growth
+
+**Tutor**, Mathnasium Learning Center (Monrovia, CA) | Jul 2024 - Aug 2025
+
+- Taught individual and group sessions for students from elementary through high school
+- Tracked student progress with data-driven assessments and shared updates with parents
+
+## Skills
+
+**Languages:** Python (pandas), R (ggplot2, dplyr), SQL (SQLite, MySQL)\
+**Tools:** RStudio, Jupyter Notebook, Tableau, Excel, GitHub, Google Analytics\
+**Certifications:** SQL for Data Science (UC Davis), Google Data Analytics
+
+## Activities
+
+UCLA Bruin Sports Analytics · UCLA DataRes
+
+---
+---
+
+## Discovering the Overlooked Jobs
+*Stats 140XP group project | Fall 2026*
+
+Using about 52,000 Indeed job postings, we looked at whether company reputation (star ratings) is linked to salary and other job features. With rank-based tests (Kruskal-Wallis and Spearman correlation), we found that reputation barely matters, so well-paying roles at lesser-known companies are easy to overlook.
+
+**Tools:** R, tidyverse, ggplot2
+
+## Car Accident Severity Predictor
+
+Built Random Forest and XGBoost models to predict how severe a car accident would be. The best model reached **94.35% accuracy** on the test set.
+
+**Tools:** Python, scikit-learn, XGBoost
+
+## NBA Points Per Game Predictor
+
+Predicted NBA players' points per game from their prior stats and physical attributes. I used Lasso regression to pick the strongest predictors, then compared linear regression and gradient boosting to improve accuracy and avoid overfitting.
+
+**Tools:** Python, scikit-learn
